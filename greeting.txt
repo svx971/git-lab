@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Hello, Git!
+=======
+Hello, GitHub!
+>>>>>>> style-b
